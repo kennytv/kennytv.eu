@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
+  robots: { index: false },
 };
 
 export default function PrivacyPolicyPage() {
@@ -23,21 +24,9 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2 className="mb-2 text-lg font-semibold text-text">2. Hosting</h2>
             <p>
-              This website is hosted by an external service provider. When you visit this website,
-              the hosting provider automatically collects information in server log files transmitted
-              by your browser, including your IP address, browser type, operating system, and the
-              page visited. This data is collected solely to ensure reliable operation of the
-              website.
-            </p>
-            <p className="mt-2">Legal basis: Legitimate interest.</p>
-          </section>
-
-          <section>
-            <h2 className="mb-2 text-lg font-semibold text-text">3. Embedded Content</h2>
-            <p>
-              The homepage embeds an iframe from GitHub (github.com). When loading this page, a
-              connection to servers of GitHub Inc. (USA) is established, and your IP address is
-              transmitted to GitHub. For more information, see the{' '}
+              This website is hosted on GitHub Pages (GitHub Inc., USA). When you visit it, GitHub
+              processes your IP address and browser information in server logs to deliver and
+              secure the site. See the{' '}
               <a
                 href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
                 target="_blank"
@@ -47,7 +36,12 @@ export default function PrivacyPolicyPage() {
               </a>
               .
             </p>
-            <p className="mt-2">Legal basis: Legitimate interest.</p>
+            <p className="mt-2">Legal basis: Legitimate interest (Art. 6(1)(f) GDPR).</p>
+          </section>
+
+          <section>
+            <h2 className="mb-2 text-lg font-semibold text-text">3. Cookies and Tracking</h2>
+            <p>This website does not use cookies, analytics, or tracking.</p>
           </section>
 
           <section>

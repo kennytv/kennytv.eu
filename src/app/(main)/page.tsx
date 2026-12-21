@@ -6,7 +6,7 @@ import { PROJECTS, SMALLER_PROJECTS } from '@/lib/constants';
 export const metadata: Metadata = {
   openGraph: {
     title: 'kennytv - Software Developer',
-    description: 'Explore my projects, like PaperMC, ViaVersion, and Hangar.',
+    description: 'Explore my projects, like PaperMC and ViaVersion.',
     url: 'https://kennytv.eu',
   },
 };
@@ -24,7 +24,7 @@ export default function HomePage() {
           </h2>
 
           {/* Main projects */}
-          <div className="grid gap-4 md:grid-cols-3 md:gap-5">
+          <div className="grid gap-4 md:grid-cols-2 md:gap-5">
             {PROJECTS.map((project, i) => (
               <ProjectCard
                 key={project.title}
@@ -35,14 +35,11 @@ export default function HomePage() {
           </div>
 
           {/* Smaller projects */}
-          <div className="mx-auto mt-5 grid max-w-4xl gap-4 md:grid-cols-2 md:gap-5">
+          <div className="mx-auto mt-5 flex max-w-4xl flex-wrap justify-center gap-4 md:gap-5">
             {SMALLER_PROJECTS.map((project, i) => (
-              <ProjectCard
-                key={project.title}
-                {...project}
-                delay={600 + i * 100}
-                small
-              />
+              <div key={project.title} className="w-full md:w-[calc(50%-0.625rem)]">
+                <ProjectCard {...project} delay={600 + i * 100} small />
+              </div>
             ))}
           </div>
         </div>

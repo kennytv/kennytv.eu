@@ -15,22 +15,9 @@ export const PROJECTS: Project[] = [
     href: 'https://github.com/ViaVersion',
     icon: 'link',
   },
-  {
-    title: 'Hangar',
-    description:
-      '<a href="https://hangar.papermc.io" target="_blank" rel="noopener">Hangar</a> is a plugin repository for Paper and Velocity plugins.',
-    href: 'https://hangar.papermc.io',
-    icon: 'plane',
-  },
 ];
 
 export const SMALLER_PROJECTS: Project[] = [
-  {
-    title: 'Item Command Converter',
-    description: 'Convert your old NBT item commands to the new 1.20.5 format.',
-    href: 'https://docs.papermc.io/misc/tools/item-command-converter',
-    icon: 'settings',
-  },
   {
     title: 'Entity Data',
     description:

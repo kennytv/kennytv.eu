@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: '%s | kennytv',
   },
   description:
-    'kennytv personal website, a software developer specializing in Minecraft-related software like PaperMC, ViaVersion, and Hangar.',
+    'kennytv personal website, a software developer specializing in Minecraft-related software like PaperMC and ViaVersion.',
   keywords: 'kennytv, Nassim Jahnke, Software Developer, Minecraft Plugins, PaperMC, Paper, ViaVersion',
   authors: [{ name: 'kennytv' }],
   metadataBase: new URL('https://kennytv.eu'),

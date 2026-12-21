@@ -1,8 +1,6 @@
 import {
   Send,
   Link as LinkIcon,
-  Plane,
-  Settings,
   Database,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
@@ -10,8 +8,6 @@ import type { LucideIcon } from 'lucide-react';
 const iconMap: Record<string, LucideIcon> = {
   send: Send,
   link: LinkIcon,
-  plane: Plane,
-  settings: Settings,
   database: Database,
 };
 

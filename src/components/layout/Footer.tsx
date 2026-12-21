@@ -8,8 +8,6 @@ export default function Footer() {
       <div className="container">
         <p className="mb-4 text-sm">
           You can contact me via Discord (if you can find me).
-          <br />
-          For business inquiries: contact(at)njahnke.dev
         </p>
         <hr className="mx-auto mb-4 w-24 border-border" />
         <ul className="flex items-center justify-center gap-3">
@@ -23,9 +21,6 @@ export default function Footer() {
           ))}
         </ul>
         <div className="mt-4 flex justify-center gap-4 text-xs">
-          <Link href="/legal" className="text-text-dim hover:text-text-muted">
-            Legal Notice
-          </Link>
           <Link href="/privacy" className="text-text-dim hover:text-text-muted">
             Privacy Policy
           </Link>
