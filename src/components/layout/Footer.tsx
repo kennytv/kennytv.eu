@@ -6,10 +6,6 @@ export default function Footer() {
   return (
     <footer className="gradient-border-top py-10 text-center text-text-dim">
       <div className="container">
-        <p className="mb-4 text-sm">
-          You can contact me via Discord (if you can find me).
-        </p>
-        <hr className="mx-auto mb-4 w-24 border-border" />
         <ul className="flex items-center justify-center gap-3">
           {SOCIAL_LINKS.map((link) => (
             <SocialLink

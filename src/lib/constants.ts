@@ -30,6 +30,4 @@ export const SMALLER_PROJECTS: Project[] = [
 export const SOCIAL_LINKS = [
   { href: 'https://bsky.app/profile/kennytv.eu', label: 'Bluesky', icon: 'bluesky' },
   { href: 'https://github.com/kennytv', label: 'GitHub', icon: 'github' },
-  { href: 'https://twitch.com/kennytvn', label: 'Twitch', icon: 'twitch' },
-  { href: 'https://twitter.com/kennytvn', label: 'Twitter', icon: 'twitter' },
 ] as const;
